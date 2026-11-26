@@ -2,7 +2,7 @@
 
 A Spotify-inspired music streaming web player UI built using HTML and CSS. This project recreates the look and layout of Spotify's web player with a clean and user-friendly interface.
 
-##**Features**
+**Features**
 
 Sidebar navigation with Home and Search options.
 Your Library section.
